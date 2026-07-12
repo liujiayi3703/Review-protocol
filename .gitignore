@@ -1,0 +1,10 @@
+/00_原始资料/*
+!/00_原始资料/README.md
+/99_待处理/*
+!/99_待处理/README.md
+/graphify-out/
+**/~$*
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
